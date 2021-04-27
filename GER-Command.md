@@ -12,7 +12,6 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 # Ash Base
 |Benutzung|Beschreibung|
 |----------|-----------|
-|**/ash &lt;&gt;**||
 |**/ash [Seitenzahl]**|Infoseite für alle Befehle.|
 |**/ash automaticdistributioninfo**|Zeigt alle Infos zum Automatischen Verteilen an.|
 |**/ash blockinfo**|Zeigt mit shift+Rechtsklick alle Blockinfos vom Lagersystem.|
