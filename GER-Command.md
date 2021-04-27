@@ -18,14 +18,35 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/ash cancel**|Bricht alle Aktionen ab.|
 |**/ash convert**|Konvertiert alte Datenbankeinträge auf Build 4. Pro Server laufend.|
 |**/ash checkunboundchest**|Checkt ob ungenutzte Verteilerkisten oder Lagerkisten ohne Verteilerkiste existieren und löscht diese.|
-|**/ash distributionchest &lt;&gt;**||
-|**/ash distributionchest &lt;&gt;**||
-|**/ash distributionchest &lt;&gt;**||
-|**/ash &lt;&gt;**||
-|**/ash &lt;&gt;**||
-|**/ash &lt;&gt;**||
-|**/ash &lt;&gt;**||
-|**/ash &lt;&gt;**||
-|**/ash &lt;&gt;**||
-|**/ash &lt;&gt;**||
-|**/ash &lt;&gt;**||
+|**/ash distributionchest &lt;&gt;**|Zwischenbefehl.|
+|**/ash distributionchest breaking**|Toggelt, ob du Verteilerkisten abbauen möchtest.|
+|**/ash distributionchest chestname &lt;Name&gt;**|Setzt einen neuen Namen für die Verteilerkiste. Vorher Verteilerkiste auswählen.|
+|**/ash distributionchest create &lt;Name&gt;**|Beginnt die Erstellung einer Verteilerkiste.|
+|**/ash distributionchest delete**|Löscht die vorher ausgewählte Verteilerkiste. Vorher die Verteilerkiste auswählen.|
+|**/ash distributionchest info [ID/Name]**|Listet alle Infos der Verteilerkiste auf.|
+|**/ash distributionchest list [Seitenzahl]**|Listet alle IDs und Namen deiner Verteilerkistena auf.|
+|**/ash distributionchest member &lt;Spielername&gt;**|Fügt einen Spieler der Mitgliedsliste hinzu oder entfernt ihn. Vorher Verteilerkiste auswählen.|
+|**/ash distributionchest openoption [ID/Kistenname]**|Öffnet das Options Menu der Verteilerkiste.|
+|**/ash distributionchest remotetriggeranimation [ID/Kistenname]**|Löst die Kistenanimationa aus der Ferne aus.|
+|**/ash distributionchest select &lt;ID/Name&gt; [Spielername]**|Wählt eine Verteilerkiste aus.|
+|**/ash distributionchest search**|Sucht die ausgewählte Verteilerkiste per Kompass.|
+|**/ash distributionchest switch**|Toggelt ob die Prioriäten aufsteigend oder absteigend berücksichtig werden sollen.|
+|**/ash distributionchest transfer &lt;Spielername&gt;**|Überträgt den Eigentümerstatus (auch der anhängenden Lagerkisten) auf den angegebenen Spieler.|
+|**/ash itemfilterset**|ZwischenBefehl.|
+|**/ash itemfilterset create &lt;Name&gt;**|Erstellt ein ItemFilterSet.|
+|**/ash itemfilterset delete**|Löscht das vorher ausgewähte ItemFilterSet.|
+|**/ash itemfilterset list [Seitezahl] [Spielername]**|Listet ItemFilterSets auf.|
+|**/ash itemfilterset name <Name>**|Setzt einen neuen Namen für den ItemFilterSet.|
+|**/ash itemfilterset select <Name/ID> [Spielername]**|Wählt einen ItemFilterSet für den Zwischenspeicher aus.|
+|**/ash itemfilterset update**|Öffnet einen ItemFilterSet zum Verändern.|
+|**/ash mode &lt;Modus&gt;**|Versetzt dich in einen spezifischen Modus.|
+|**/ash playerinfo [Spielername]**|Zeigt alle Infos von dir oder dem angegebenen Spieler an.|
+|**/ash storagechest**|Zwischenbefehl|
+|**/ash storagechest create**|Setzt den Spieler in den Erstellungsmodus für Lagerkisten.|
+|**/ash chestname &lt;Name&gt;**|Setzt einen neuen Namen für die Lagerkiste.|
+|**/ash storagechest delete**|Löscht vorher ausgewählte Lagerkiste.|
+|**/ash storagechest info**|Zeigt alle Informationen zu der ausgewählten Lagerkiste an.|
+|**/ash storagechest list [Seitenzahl] [Spielername]**|Listet alle LagerkistenIDs des Spielers auf.|
+|**/ash storagechest openoption [ID/Kistenname] **|Öffnet das Options Menu der Lagerkiste.|
+|**/ash storagechest select &lt;id&gt;**|Wählt eine Lagerkiste aus.|
+|**/ash storagechest search**|Sucht per Kompass die Lagerkiste.|
