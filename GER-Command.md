@@ -47,6 +47,6 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/ash storagechest delete**|Löscht vorher ausgewählte Lagerkiste.|
 |**/ash storagechest info**|Zeigt alle Informationen zu der ausgewählten Lagerkiste an.|
 |**/ash storagechest list [Seitenzahl] [Spielername]**|Listet alle LagerkistenIDs des Spielers auf.|
-|**/ash storagechest openoption [ID/Kistenname] **|Öffnet das Options Menu der Lagerkiste.|
+|**/ash storagechest openoption [ID/Kistenname]**|Öffnet das Options Menu der Lagerkiste.|
 |**/ash storagechest select &lt;id&gt;**|Wählt eine Lagerkiste aus.|
 |**/ash storagechest search**|Sucht per Kompass die Lagerkiste.|
