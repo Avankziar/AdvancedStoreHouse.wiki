@@ -18,6 +18,8 @@ Bei Erfolg wird das im Chat angezeigt.
 
 # Lager Optisch visualisieren
 Per normalen Rechtsklick auf eine Verteilerkiste mit einem Schmelzofen, kann das angesprochene Lagersystem optisch mit Partikel angeschaut werden. Dabei erscheinen Wassertropfen bei der Verteilerkiste, grüne Sterne bei normalen Lagerkisten, großer Rauch bei Endlagerkisten und Flammen bei Voidkisten.
+<br>**Für ein kurzes Video auf das Thumbnail klicken.**<br>
+[![Watch the video](https://i9.ytimg.com/vi/A1HvgBKgQIc/mq2.jpg?sqp=COzcoYQG&rs=AOn4CLCGwf2MOyKRu6UGaYL3Um_KxKwA2Q)](https://youtu.be/A1HvgBKgQIc)
 
 # Lagersystem kopieren
 Um ein ganzes Lagersystem auf eine neue Verteilerkiste zu kopieren, wählt man die zu kopierende Verteilerkiste aus und klick mit Rechtsklick auf die zukünftige Verteilerkiste. Es erstellt sich eine exakte Kopie des Lagersystems. Einzig der Standort der Verteilerkisten unterscheidet sich.
