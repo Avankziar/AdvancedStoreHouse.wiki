@@ -9,6 +9,8 @@ Sollten mehrere Kisten auf dem gleichen Block sein, so wird dir im Chat alle gef
 
 # Kisten GUI öffnen
 Die GUIs der Kisten können ebenfalls per Befehl ferngeöffnet werden, jedoch kann man mit Shift + Rechstklick für Verteilerkisten und Rechtsklick für Lagerkisten dieses GUI auch mit einem standart Ofen geöffnet werden. Falls mehrere Kisten auf einem Block registriert sind, kannst du im Chat alle gefundenen Kisten einsehen und per Klick in den Chat dort das Kisten GUI öffnen.
+<br>**Für ein kurzes Video auf das Thumbnail klicken.**<br>
+[![Watch the video](https://i9.ytimg.com/vi/o9mbP3S--kc/mq1.jpg?sqp=COjVoYQG&rs=AOn4CLBh_Ys_K4XapEpi3j1V5gju5iy98w)](https://youtu.be/o9mbP3S--kc)
 
 # Kisteposition ändern
 Mit einem Räucherofen kannst du vorher ausgewählte Kisten versetzten. Dabei versetzt Shift + Rechtsklick Verteilerkisten und nur Rechtsklick Lagerkisten.
