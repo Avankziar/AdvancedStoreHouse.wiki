@@ -2,7 +2,7 @@ Home [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Home) [GER](
 * Features [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Home#features)
 * Future Features [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Home#future-feature)
 
-Commands[ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Commands) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Commands)<br>
+Commands [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Commands) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Commands)<br>
 
 Permission [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Permission) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Permission)<br>
 Yamls [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Yamls) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Yamls)<br>
