@@ -1,5 +1,5 @@
 Willkommen zum Wiki von AdvancedStoreHouse (ASH)!
-**Info, alle enthaltenen Bilder und Videos können für nicht kommerzielle Zwecke benutzt werden.**
+<br>**Info, alle enthaltenen Bilder und Videos können für nicht kommerzielle Zwecke benutzt werden.**
 
 # Beschreibung
 ASH ist als wortwörtliches Lagersystem gedacht. Bedeutet, dass es für die Sortierung und Lagerungen der eigenen Items zuständig ist.
