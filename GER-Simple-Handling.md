@@ -5,11 +5,16 @@ Unter vereinfachte Handhabung versteht man in ASH, das benutzten von vordefinier
 Kisten können per Befehl ausgewählt werden, erweist sich jedoch meist als etwas fummelig. Einfacher ist es, wenn man vorort die Kiste mit einem Faß anklickt. Sollte man eine Verteilerkiste auswählen wollen, so nutze Shift + Rechtsklick. Bei Lagerkisten nur Rechtsklick.<br>
 Der Chat zeigt dir dann an, welche Kiste du ausgewählt hast.<br>
 Sollten mehrere Kisten auf dem gleichen Block sein, so wird dir im Chat alle gefundenen Kisten angezeigt, welche du nun per Icons im Chat anklicken kannst um diese auszuwählen.<br>**Für ein kurzes Video auf das Thumbnail klicken.**<br>
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/AoPbEwoJdKU" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+<head>
+  <strong>Titel</strong>
+<div>
+    <p><b>Hinweis:</b> Text</p>
+</div>
+<a class="video-link" href="https://youtu.be/AoPbEwoJdKU">Link</a>
+<button>Video abspielen</button>
+  <link rel="stylesheet" href="dsgvo-video-embed.min.css">
+  <script src="dsgvo-video-embed.min.js"></script>
+</head>
 
 [![Watch the video](https://i9.ytimg.com/vi/AoPbEwoJdKU/mq2.jpg?sqp=CJDRoYQG&rs=AOn4CLDhHKDldFhDd7r78lpV07mpchNDNQ)](https://youtu.be/AoPbEwoJdKU)
 
