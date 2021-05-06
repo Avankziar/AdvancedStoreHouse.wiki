@@ -50,5 +50,4 @@ Commands always use characters to describe states. Here follows therefore a list
 |**/ash storagechest list [page number] [player name]**|Lists all storageboxIDs of the player.|
 |**/ash storagechest openoption [ID/box name]**|Opens the options menu of the storage box.|
 |**/ash storagechest select &lt;id&gt;**|Select a storage crate.|
-|**/ash storagechest search [ID/boxname]**|Without item in hand, the selected storagebox will be searched by particle. With item in hand, all storage crates (From the same storage system) are searched by particle sorting this item.
-*** Translated with www.DeepL.com/Translator (free version) ***
+|**/ash storagechest search [ID/boxname]**|Without item in hand, the selected storagebox will be searched by particle. With item in hand, all storage crates (From the same storage system) are searched by particle sorting this item.|
