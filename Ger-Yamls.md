@@ -1,3 +1,6 @@
+# Hinweis
+Wenn Ihr die Sprache ändert, bitte alle Dateien außer der config.yml löschen. Dann restarten. So wird garantiert, dass keine Fehler zustande kommen.
+
 # Plugin
 ```
 Stand 28.04.2021
