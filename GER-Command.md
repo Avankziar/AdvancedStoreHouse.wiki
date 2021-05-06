@@ -17,8 +17,9 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/ash blockinfo**|Zeigt mit shift+Rechtsklick alle Blockinfos vom Lagersystem.|
 |**/ash cancel**|Bricht alle Aktionen ab.|
 |**/ash convert**|Konvertiert alte Datenbankeinträge auf Build 4. Pro Server laufend.|
+|**/ash cutandpaste**|Schneidet vorher ausgewählte Lagerkisten aus und fügt sie zu einer bestehenden Verteilerkiste hinzu.|
 |**/ash checkunboundchest**|Checkt ob ungenutzte Verteilerkisten oder Lagerkisten ohne Verteilerkiste existieren und löscht diese.|
-|**/ash distributionchest &lt;&gt;**|Zwischenbefehl.|
+|**/ash distributionchest**|Zwischenbefehl.|
 |**/ash distributionchest breaking**|Toggelt, ob du Verteilerkisten abbauen möchtest.|
 |**/ash distributionchest chestname &lt;Name&gt;**|Setzt einen neuen Namen für die Verteilerkiste. Vorher Verteilerkiste auswählen.|
 |**/ash distributionchest create &lt;Name&gt;**|Beginnt die Erstellung einer Verteilerkiste.|
@@ -29,7 +30,7 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/ash distributionchest openoption [ID/Kistenname]**|Öffnet das Options Menu der Verteilerkiste.|
 |**/ash distributionchest remotetriggeranimation [ID/Kistenname]**|Löst die Kistenanimationa aus der Ferne aus.|
 |**/ash distributionchest select &lt;ID/Name&gt; [Spielername]**|Wählt eine Verteilerkiste aus.|
-|**/ash distributionchest search**|Sucht die ausgewählte Verteilerkiste per Kompass.|
+|**/ash distributionchest search [ID/Kistenname]**|Ohne Item in der Hand, wird die ausgewählte Verteilerkiste per Partikel gesucht. Mit Item in der Hand, werden alle Lagerkisten mit Partikel gesucht, welche dieses Item sortieren.|
 |**/ash distributionchest switch**|Toggelt ob die Prioriäten aufsteigend oder absteigend berücksichtig werden sollen.|
 |**/ash distributionchest transfer &lt;Spielername&gt;**|Überträgt den Eigentümerstatus (auch der anhängenden Lagerkisten) auf den angegebenen Spieler.|
 |**/ash itemfilterset**|ZwischenBefehl.|
@@ -49,4 +50,4 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/ash storagechest list [Seitenzahl] [Spielername]**|Listet alle LagerkistenIDs des Spielers auf.|
 |**/ash storagechest openoption [ID/Kistenname]**|Öffnet das Options Menu der Lagerkiste.|
 |**/ash storagechest select &lt;id&gt;**|Wählt eine Lagerkiste aus.|
-|**/ash storagechest search**|Sucht per Kompass die Lagerkiste.|
+|**/ash storagechest search [ID/Kistenname]**|Ohne Item in der Hand, wird die ausgewählte Lagerkistekiste per Partikel gesucht. Mit Item in der Hand, werden alle Lagerkisten (Vom gleichen Lagersystem) mit Partikel gesucht, welche dieses Item sortieren.|
