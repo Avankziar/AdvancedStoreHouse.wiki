@@ -57,10 +57,6 @@ ChestsPerTick: 5
 //In wieviele Sekunden Abstand, die Voidkisten geleert werden soll.
 VoidChestRun: 300
 VoidChestsPerTick: 10
-//Wieviele Kisten pro Spieler erstellt werden darf. Anmerkung könnte buggy sein.
-MaximumDistributionChest: 500
-MaximumStorageChestPerDistributionChest: 500
-MaximumItemFilterSet: 500
 //Falls eine Verteilerkiste abgebaut werden soll, werden alle anhängenden Lagerkisten auch gelöscht.
 BlockBreakDistributionChestDeleteLinkedStorageChest: true
 //Der Radius, inwiefern Knöpfe und Druckplatten Kisten dessen Verteilung auslösen
