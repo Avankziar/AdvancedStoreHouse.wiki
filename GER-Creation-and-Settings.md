@@ -18,7 +18,7 @@ Sollte man an irgendeinem Punkt ein bestehendes Lagersystem erweiteren wollen, s
 Nun gibt man den Befehl **/ash storagechest create** ein. Nun befindet man sich wieder in dem Erstellungsmodus um Lagerkisten für die Verteilerkiste zu erstellen.
 
 # Settings
-Um Einstellungen am Lagersystem zu verändern, so kann man all dies über die Menüs der Verteilerkiste bzw. der Lagerkisten machen. Zum öffnen des Menüs nutzt man die Vereinfachte Handhabung oder den Befehl **/ash [distributionchest/storagechest] [ID/Name]**.
+Um Einstellungen am Lagersystem zu verändern, so kann man all dies über die Menüs der Verteilerkiste bzw. der Lagerkisten machen. Zum öffnen des Menüs nutzt man die Vereinfachte Handhabung oder den Befehl **/ash [distributionchest/storagechest] openoption [ID/Name]**.
 <br>Verteilerkisten wie Lagerkisten haben eine Basis- und eine Experteneinstellung. (Für welche auch eine Permission benötigt wird). Um zwischen diesen hin und herzuwechseln muss man in der linken oberen Ecke den Button anklicken.
 
 # Verteilerkiste
