@@ -2,7 +2,7 @@
 Um ein Lagersystem zu erstellen fängt man zuerst mit den Befehl **/ash distributionchest create &lt;Name&gt;** an. Dies versetzt den Spieler in den Zustand um eine Verteilerkiste zu erstellen. Nun klickt man mit Shift + Rechtsklick auf die gewünschte Kiste. Im Chat sollte man nun angezeigt bekommen haben, das die Kiste erfolgreich als Verteilerkiste registriert wurde. Nach der Erstellung der Verteilerkiste befindet sich der Spieler in dem Modus zur Erstellung von Lagerkisten für diese Verteilerkiste. Dazu hat der Spieler nun 3 Möglichkeiten.
 
 ## Lagerkiste ohne Item in der Hand erstellen
-Wenn man die gewünschte zukünftige Lagerkiste mit Shift + Rechtsklick ohne ein Item in der Hand anklickt, so öffnet sich ein leeres Menü. Dieses Menü ist das ItemFilterSet der Lägerkiste, welches bestimmt, nach welchen Items diese Lagerkiste in Zukunft filtern soll.
+Wenn man die gewünschte zukünftige Lagerkiste mit Shift + Rechtsklick ohne ein Item in der Hand anklickt, so öffnet sich ein leeres Menü. Dieses Menü ist das ItemFilterSet der Lagerkiste, welches bestimmt, nach welchen Items diese Lagerkiste in Zukunft filtern soll.
 
 ## Lagerkiste mit dem Item "Kiste" in der Hand erstellen
 Wenn man die gewünschte zukünftige Lagerkiste mit Shift + Rechtsklick mit dem Item **Kiste** in der Hand anklickt, so öffnet sich kein Menü, stattdessen werden die Items, welche sich in der zukünftigen Lagerkiste befinden als Filter benuzt.
