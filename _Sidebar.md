@@ -7,7 +7,7 @@ Commands [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Command)
 Permission [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Permission) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Permission)<br>
 Limits [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Limits) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Limits)<br>
 Yamls [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Yamls) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Yamls)<br>
-Creation and Settings [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Creation-and-Settings) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Creation-and-Settings)
+Creation and Settings [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Creation-and-Settings) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Creation-and-Settings)<br>
 * Settings [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Creation-and-Settings#settings) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Creation-and-Settings#settings)
 
 Simple Handling [ENG](https://github.com/Avankziar/AdvancedStoreHouse/wiki/ENG-Simple-Handling) [GER](https://github.com/Avankziar/AdvancedStoreHouse/wiki/GER-Simple-Handling)
