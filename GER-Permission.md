@@ -13,22 +13,22 @@ Alle Permissionpfade in der commands.yml starten mit "Bypass."
 
 |Pfad|Permission|Beschreibung|
 |----------|----------|----------|
-|Delete|ash.bypass.delete||
-|ItemFilterSet|ash.bypass.itemfilterset||
-|ItemFilterSetSelect|ash.bypass.itemfiltersetselect||
-|ItemFilterSetList|ash.bypass.itemfiltersetlist||
-|ItemFilterSetUpdate|ash.bypass.itemfiltersetupdate||
-|Info|ash.bypass.info||
-|Select|ash.bypass.select||
-|PlayerInfo|ash.bypass.playerinfo||
-|List|ash.bypass.list||
-|Search|ash.bypass.search||
-|Transfer|ash.bypass.transfer||
-|Random|ash.bypass.random||
-|Reposition|ash.bypass.reposition||
-|OpenOption|ash.bypass.openoption||
-|Visual|ash.bypass.visual||
-|Sign|ash.bypass.sign||
-|ExpertModus|ash.bypass.expertmodus||
-|CreateDropper|ash.bypass.createdropper||
-||ash.bypass.||
+|Delete|ash.bypass.delete|Lässt Lagersysteme löschen obwohl man nicht der Eigentümer ist. Empfohlen nur für Admins.|
+|ItemFilterSet|ash.bypass.itemfilterset|Lässt einen über das Limit von ItemFilterSet gehen um diese zu erstellen.|
+|ItemFilterSetSelect|ash.bypass.itemfiltersetselect|Lasst ein ItemFilterSet nutzten obwohl man nicht der Eigentümer ist.|
+|ItemFilterSetList|ash.bypass.itemfiltersetlist|Lässt die Liste vom ItemFilterSet durschschauen, auch wenn man nicht der Eigentümer ist. Empfohlen nur für Admins.|
+|ItemFilterSetUpdate|ash.bypass.itemfiltersetupdate|Lässt im Itemfilterset ein Update setzten, auch wenn man nicht der Eigentümer ist. Empfohlen nur für Admins.|
+|Info|ash.bypass.info|Erlaubt Information in bestimmten Befehlen zu erhalten, wo man nicht Eigentümer oder Mitglied ist. Empfohlen nur für Admins.|
+|Select|ash.bypass.select|Erlaubt mit einem Fass in der Hand Kisten auszuwählen.|
+|PlayerInfo|ash.bypass.playerinfo|Erlaubt /ash playerinfo, für andere Spieler nachzuschauen. Empfohlen nur für Admins.|
+|List|ash.bypass.list|Erlaubt in anderen Lagersystemen die Kistenlisten einzusehen. Empfohlen nur für Admins.|
+|Search|ash.bypass.search|Erlaubt in Lagersystem nach Lagerkisten mit bestimmten Items zu suchen auch wenn man nicht der Eigentümer oder Mitglied ist. Empfohlen nur für Admins.|
+|Transfer|ash.bypass.transfer|Erlaubt ein Lagersystem an einen Anderen Spieler zu verteilen wenn man nicht der Owner ist. Empfohlen nur für Admins.|
+|Random|ash.bypass.random|Erlaubt die Einstellung in der Gui Random. Empfohlen nur für Admins.|
+|Reposition|ash.bypass.reposition|Erlaubt die Repositionierung mit einem Räucherofen in der Hand.|
+|OpenOption|ash.bypass.openoption|Erlaubt das Öfnen des Guis mit einem Ofen in der Hand.|
+|Visual|ash.bypass.visual|Erlaubt die Anzeige von Partikelanimationen mit einem Schmelzofen um zu zeigen, welche Art von Kiste es sich im Lagersystem handelt.|
+|Sign|ash.bypass.sign|Erlaubt die Erstellung von Schilder mit SWITCH/DISTRIBUTE Funktion für ASH.|
+|ExpertModus|ash.bypass.expertmodus|Erlaubt die Einsicht auf den ExpertenModus der Guis.|
+|CreateDropper|ash.bypass.createdropper|Bypass um Dropper als Lagerkisten zu registrieren. Nur für Admin empfohlen.|
+|CopyAndPaste|ash.bypass.copyandpaste|Erlaubt das kopieren und einfügen von Lagersystem auf andere Kisten. (Ohne Inhalt)|
